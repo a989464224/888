@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">网络天气</string>
+    <string name="weather_title">天气详情</string>
+    <string name="search_hint">搜索城市（如：北京）</string>
+    <string name="load_city_failed">城市列表加载失败</string>
+    <string name="weather_failed">天气数据加载失败，请检查网络后重试</string>
+    <string name="forecast_title">未来7天天气预报</string>
+    <string name="humidity">湿度</string>
+    <string name="pm25">PM2.5</string>
+    <string name="air_quality">空气质量</string>
+    <string name="wind">风向风力</string>
+    <string name="sunrise">日出</string>
+    <string name="sunset">日落</string>
+    <string name="cold_tip">感冒提示</string>
+</resources>
